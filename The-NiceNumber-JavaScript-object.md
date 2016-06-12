@@ -5,3 +5,5 @@ The NiceNumber.js file contains a JavaScript object that simply puts together a 
 * 48,000,000 -> "nearly 50 million"
 
 And so on. It's not supposed to be code that comprehensively handles all numbers; it's just a simple object thrown together for this project.
+
+Check the JavaScript console for the precise calculated number, if you're interested. I just threw that in there in case you were curious.
