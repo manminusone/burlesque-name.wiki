@@ -20,3 +20,7 @@ Note that some items in the lists are listed under the letter which the starting
 ## namelist Array
 
 The namelist Array is a collection of anonymous functions that each generate a single burlesque name, using any of the above-listed arrays. The result is passed back in a two-element Array; the second item in the array is the size of the namespace that the function is using (that is, a number representing the total number of possible names that that function could generate). This is used in reporting statistics on the front page, to alert users how big the namespace is.
+
+## Cached Names
+
+When a BurlesqueName object is instantiated it kicks off a window.SetTimeout thread that fills up an array with random names. This is to provide a minimum of response time when your program calls the object. Use the *cachedname* function instead of *name* to grab a cached name.
